@@ -1,0 +1,41 @@
+{
+  "name": "workers-btc-checkout",
+  "version": "1.0.0",
+  "description": "Zero-dependency non-custodial watch-only Bitcoin BIP-84 (zpub/xpub -> bc1q Bech32) + BIP-21 Unified QR + LUD-16 Lightning Address (LNURL-pay) + mempool.space settlement verification toolkit for Cloudflare Workers.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts"
+  },
+  "keywords": [
+    "bitcoin",
+    "lightning",
+    "bip84",
+    "bip32",
+    "bip21",
+    "lnurl",
+    "bech32",
+    "non-custodial",
+    "cloudflare-workers",
+    "zero-dependencies"
+  ],
+  "homepage": "https://aibitcointutor.com/open-source",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aibitcointutor/workers-btc-checkout.git"
+  },
+  "author": "AI Bitcoin Tutor <support@aibitcointutor.com> (https://aibitcointutor.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
